@@ -5,8 +5,8 @@ on:
       # - cron: minute,hour,date,month,week
     - cron: "0 0 * * *"    
 
- jobs:
-   run-script:
+jobs:
+  run-script:
      runs-on: ubuntu-latest
 
      steps:
